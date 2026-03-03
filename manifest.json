@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "StyleStack AI",
+    "version": "1.0",
+    "permissions": [
+      "storage",
+      "activeTab",
+      "scripting"
+    ],
+    "action": {
+      "default_popup": "popup.html"
+    }
+  }
